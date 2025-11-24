@@ -1,0 +1,5 @@
+{
+  "name": "Pro Browser Editor",
+  "description": "A fully browser-based image editor to remove backgrounds, isolate subjects, crop, and upscale images manually.",
+  "requestFramePermissions": []
+}
